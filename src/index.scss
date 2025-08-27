@@ -1,0 +1,24 @@
+.wp-block-button {
+	.wp-block-button__link.has-iconify {
+		display: flex;
+		align-items: center;
+
+		svg {
+			width: 1.5rem;
+			width: 1.5rem;
+			display: block;
+
+			[style*="stroke:"],
+			[style*="stroke: "],
+			[stroke*="#"] {
+				stroke: currentColor !important;
+			}
+
+			[style*="fill:"],
+			[style*="fill: "],
+			[fill*="#"] {
+				fill: currentColor !important;
+			}
+		}
+	}
+}

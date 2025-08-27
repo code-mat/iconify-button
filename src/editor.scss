@@ -1,0 +1,55 @@
+.wp-block-button.has-iconify {
+	&.has-iconify--right {
+		.wp-block-button__link {
+			&::before {
+				content: none;
+			}
+
+			&::after {
+				content: "";
+			}
+		}
+	}
+
+	.wp-block-button__link {
+		gap: var(--iconify-gap);
+		display: flex;
+		align-items: center;
+
+		&::before {
+			content: "";
+		}
+
+		&::after,
+		&::before {
+			width: 1.5rem;
+			height: 1.5rem;
+			mask-image: var(--iconify-mask-url);
+			mask-size: contain;
+			mask-position: center;
+			mask-repeat: no-repeat;
+			background-color: currentColor;
+			display: inline-block;
+		}
+	}
+}
+
+.iconify-button {
+	.iconify-button__grid {
+		border: 1px solid var(--wp-components-color-gray-600, #949494);
+		border-radius: 2px;
+		padding: 3px;
+
+		.iconify-button__preview {
+			svg {
+				width: 1.5rem;
+				height: 1.5rem;
+				display: block;
+
+				path {
+					fill: currentColor;
+				}
+			}
+		}
+	}
+}
